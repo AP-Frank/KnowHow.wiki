@@ -23,6 +23,9 @@ set mouse-=a                           " resolves copy issues between bash and w
 
 set number                             " show line numbers
 
+set t_ut=                              " background color erase is set to empty string, otherwise could
+                                       " by e.g. the default terminal background (problem with 256 colors)
+
 let g:gruvbox_contrast_dark = 'hard'   " option for gruvbox, increases contrast
 colo gruvbox                           " select a color scheme
 set background=dark                    " background is dark
