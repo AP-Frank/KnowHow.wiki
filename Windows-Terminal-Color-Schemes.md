@@ -20,6 +20,6 @@ cd /mnt/c/PATH_TO_COLORTOOL
 
 ## Additional Color Themes
 
-Additional themes can be found e.g. (here)[https://github.com/mbadolato/iTerm2-Color-Schemes]. All ``.itermcolors`` compatible schemes can be used.
+Additional themes can be found e.g. [here](https://github.com/mbadolato/iTerm2-Color-Schemes). All ``.itermcolors`` compatible schemes can be used.
 
 Download files and put them into the ``/schemes`` directory.
