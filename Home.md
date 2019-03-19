@@ -1,3 +1,13 @@
 # The KnowHow Wiki
 
 This wiki contains things we have stumbled upon and contains pointers for further reading.
+
+Index:
+* Linux
+    * [OpenVSwitch Usage](https://github.com/AP-Frank/KnowHow/wiki/OpenVSwitch-Usage)
+    * [Remote Script Execution (via SSH)](https://github.com/AP-Frank/KnowHow/wiki/Remote-Script-Execution-(via-SSH))
+    * [Linux VIM configuration file](https://github.com/AP-Frank/KnowHow/wiki/Linux-VIM-configuration-file)
+    * [Bash Prompt](https://github.com/AP-Frank/KnowHow/wiki/Bash-Prompt)
+    * [Github SSH and Useful Commands](https://github.com/AP-Frank/KnowHow/wiki/Github-SSH-and-Useful-Commands)
+* Windows
+    * [Windows Terminal Color Schemes](https://github.com/AP-Frank/KnowHow/wiki/Windows-Terminal-Color-Schemes)
