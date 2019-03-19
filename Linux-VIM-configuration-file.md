@@ -1,0 +1,33 @@
+Configure VIM
+=============
+
+Step 1:
+-------
+Create a vimrc configuration file:
+
+````bash
+vi ~/.vimrc
+````
+	
+This is a per user configuration file.
+
+Step 2:
+-------
+Add the following content:
+
+````bash
+" this is a comment
+	
+syntax on                              " enable syntax highlighting
+set mouse-=a                           " resolves copy issues between bash and windows
+
+set number                             " show line numbers
+
+let g:gruvbox_contrast_dark = 'hard'   " option for gruvbox, increases contrast
+colo gruvbox                           " select a color scheme
+set background=dark                    " background is dark
+
+set tabstop=4                          " tab width is 4 spaces
+set expandtab                          " tab is replaced by tabstop spaces
+````
+
