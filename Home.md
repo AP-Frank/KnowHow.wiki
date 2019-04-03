@@ -9,5 +9,6 @@ Index:
     * [Linux VIM configuration file](https://github.com/AP-Frank/KnowHow/wiki/Linux-VIM-configuration-file)
     * [Bash Prompt](https://github.com/AP-Frank/KnowHow/wiki/Bash-Prompt)
     * [Github SSH and Useful Commands](https://github.com/AP-Frank/KnowHow/wiki/Github-SSH-and-Useful-Commands)
+    * [Grep](https://github.com/AP-Frank/KnowHow/wiki/Grep)
 * Windows
     * [Windows Terminal Color Schemes](https://github.com/AP-Frank/KnowHow/wiki/Windows-Terminal-Color-Schemes)
