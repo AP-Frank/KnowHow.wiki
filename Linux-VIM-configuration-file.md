@@ -32,5 +32,6 @@ set background=dark                    " background is dark
 
 set tabstop=4                          " tab width is 4 spaces
 set expandtab                          " tab is replaced by tabstop spaces
+set autoindent                         " indent is preserved when starting a new line
 ````
 
