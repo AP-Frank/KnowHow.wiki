@@ -12,3 +12,5 @@ Index:
     * [Grep](https://github.com/AP-Frank/KnowHow/wiki/Grep)
 * Windows
     * [Windows Terminal Color Schemes](https://github.com/AP-Frank/KnowHow/wiki/Windows-Terminal-Color-Schemes)
+* Git
+    * [Moving branches to new repository](https://github.com/AP-Frank/KnowHow/wiki/%5Bgit%5D-Moving-branches-to-new-repository)
