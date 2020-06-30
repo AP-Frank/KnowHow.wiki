@@ -35,6 +35,8 @@ set expandtab                          " tab is replaced by tabstop spaces
 set shiftwidth=4                       " shift is also 4 spaces
 set autoindent                         " indent is preserved when starting a new line
 
+au FileType gitcommit set tw=72        " au = short version of autocommand, set the auto linewrap for gitcommits to 72 characters
+
 if has("autocmd")
     filetype indent on                 " base indent on filetype if it is recognized
 endif
