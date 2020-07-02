@@ -1,4 +1,4 @@
-Place content into a .reg file and double click it to import it into the registry.
+## Place content into a .reg file and double click it to import it into the registry
 ```
 Windows Registry Editor Version 5.00
 
@@ -54,4 +54,16 @@ Windows Registry Editor Version 5.00
 ;Local Videos
 [HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\FolderDescriptions\{35286a68-3c57-41a1-bbb1-0eae73d76c95}]
 "ParsingName"="shell:::{20D04FE0-3AEA-1069-A2D8-08002B30309D}\\::{f86fa3ab-70d2-4fc7-9c99-fcbf05467f3a}"
+```
+
+## If you want the full path for the user folder as well:
+```
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\FolderDescriptions\{f3ce0f7c-4901-4acc-8648-d5d44b04ef8f}]
+"ParsingName"=-
+```
+
+Restore defaults:
+```
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\FolderDescriptions\{f3ce0f7c-4901-4acc-8648-d5d44b04ef8f}]
+"ParsingName"="::{59031a47-3f72-44a7-89c5-5595fe6b30ee}"
 ```
