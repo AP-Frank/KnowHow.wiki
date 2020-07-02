@@ -1,3 +1,4 @@
+Place content into a .reg file and double click it to import it into the registry.
 ```
 Windows Registry Editor Version 5.00
 
