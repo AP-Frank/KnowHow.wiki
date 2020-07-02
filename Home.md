@@ -15,6 +15,7 @@ Index:
     * [Windows Terminal Preview](https://github.com/AP-Frank/KnowHow/wiki/Terminal-Preview-and-Cascadia)
     * [WSL](https://github.com/AP-Frank/KnowHow/wiki/WSL)
     * [BitLocker](https://github.com/AP-Frank/KnowHow/wiki/Windows-BitLocker)
+    * [Full paths for special folders](https://github.com/AP-Frank/KnowHow/wiki/Show-full-path-for-special-folders)
 * Git
     * [Moving branches to new repository](https://github.com/AP-Frank/KnowHow/wiki/%5Bgit%5D-Moving-branches-to-new-repository)
 * LaTeX
