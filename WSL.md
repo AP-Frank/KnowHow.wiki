@@ -5,6 +5,15 @@ WSL directories in Windows
 
 	%localappdata%\lxss
 
+## Inkscape in WSL1 and Ubuntu > 19.10
+(For example when using svg package in LaTex)
+
+https://gitlab.com/inkscape/inkscape/-/issues/1420
+
+Error: `Wrong __data_start/_end pair` 
+
+Solution: Set environment variable `_INKSCAPE_GC=disable`
+
 # WSL2 Differences
 
 ## XServer
