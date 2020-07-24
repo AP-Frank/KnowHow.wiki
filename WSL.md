@@ -5,7 +5,7 @@ WSL directories in Windows
 
 	%localappdata%\lxss
 
-## Inkscape in WSL1 and Ubuntu > 19.10
+## Inkscape in WSL1 and Ubuntu >= 19.10
 (For example when using svg package in LaTex)
 
 https://gitlab.com/inkscape/inkscape/-/issues/1420
