@@ -19,5 +19,7 @@ Index:
     * [Persistent Aliases](https://github.com/AP-Frank/KnowHow/wiki/Persistent-Shell-Alias)
 * Git
     * [Moving branches to new repository](https://github.com/AP-Frank/KnowHow/wiki/%5Bgit%5D-Moving-branches-to-new-repository)
+* GitHub
+    * [Get latest release from GitHub with specified major version](https://github.com/AP-Frank/KnowHow/wiki/Get-latest-release-from-GitHub-with-specified-major-version)
 * LaTeX
     * [Tipps and Tricks](https://github.com/AP-Frank/KnowHow/wiki/LaTex-Tipps-and-Tricks)
