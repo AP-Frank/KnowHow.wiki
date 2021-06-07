@@ -9,6 +9,7 @@ With this root certifcate create a server certificate.
 ## Switch Config
 
 ### TLS/SSL
+
 Create the required private key and certificate with the certificate manager provided by the NAS. Use a signing request.
 
 The switch must have HTTPS disabled before the configuration can be changed.
@@ -20,6 +21,10 @@ The switch must have HTTPS disabled before the configuration can be changed.
 5. Activate HTTPS on switch
 
 Based on [Stackoverflow](https://serverfault.com/questions/807993/configuring-a-custom-https-certificate-on-a-netgear-switch-e-g-gs724t), however, dhparams are not required.
+
+### There is also the possibility to update the files via HTTP
+
+Under Maintenance Update you can also select those files.
 
 
 ## Host Config
