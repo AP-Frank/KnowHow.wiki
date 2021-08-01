@@ -17,6 +17,7 @@ Index:
     * [BitLocker](https://github.com/AP-Frank/KnowHow/wiki/Windows-BitLocker)
     * [Full paths for special folders](https://github.com/AP-Frank/KnowHow/wiki/Show-full-path-for-special-folders)
     * [Persistent Aliases](https://github.com/AP-Frank/KnowHow/wiki/Persistent-Shell-Alias)
+    * [Tiered Storage Spaces](https://github.com/AP-Frank/KnowHow/wiki/Windows-Tiered-Storage-Spaces)
 * Git
     * [Moving branches to new repository](https://github.com/AP-Frank/KnowHow/wiki/%5Bgit%5D-Moving-branches-to-new-repository)
 * GitHub
